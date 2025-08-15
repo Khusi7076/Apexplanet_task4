@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<center>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rima's Portfolio</title>
+  <link rel="stylesheet" href="style4.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h1>Hi, I'm Rima</h1>
+    <p>Methodical, curious, and passionate about inclusive tech. I love solving problems with structured thinking and clean code.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+      <h3>📝 To-Do List App</h3>
+      <input type="text" id="task-input" placeholder="Add a task..." />
+      <button onclick="addTask()">Add</button>
+      <ul id="task-list"></ul>
+    </div>
+
+    <div class="project">
+      <h3>🛍️ Product Listing Page</h3>
+      <label>Filter by Category:
+        <select id="category-filter">
+          <option value="all">All</option>
+          <option value="tech">Tech</option>
+          <option value="fashion">Fashion</option>
+        </select>
+      </label>
+
+      <label>Sort by Price:
+        <select id="price-sort">
+          <option value="asc">Low to High</option>
+          <option value="desc">High to Low</option>
+        </select>
+      </label>
+
+      <div id="product-list"></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form id="contact-form">
+      <input type="text" placeholder="Name" required />
+      <input type="email" placeholder="Email" required />
+      <textarea placeholder="Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Rima</p>
+  </footer>
+
+  <script src="script4.js"></script>
+  <script src="todo.js"></script>
+  <script src="product.js"></script>
+</center>
+</body>
+</html>
